@@ -1,8 +1,8 @@
 # Classic Snake
 
-[Play online on GitHub Pages](https://noki8188.github.io/game/)
+[Play online on GitHub Pages](https://noki8188.github.io/snake-portfolio/)
 
-Repository: [https://github.com/noki8188/game](https://github.com/noki8188/game)
+Repository: [https://github.com/noki8188/snake-portfolio](https://github.com/noki8188/snake-portfolio)
 
 ## 日本語
 
@@ -14,7 +14,7 @@ Repository: [https://github.com/noki8188/game](https://github.com/noki8188/game)
 公開 URL:
 
 ```text
-https://noki8188.github.io/game/
+https://noki8188.github.io/snake-portfolio/
 ```
 
 ### このプロジェクトを作った理由
@@ -81,11 +81,8 @@ GitHub の `Settings` -> `Pages` で以下を設定します。
 公開後の URL は以下です。
 
 ```text
-https://noki8188.github.io/game/
+https://noki8188.github.io/snake-portfolio/
 ```
-
-2026-03-19 時点ではこの URL は 404 を返していたため、README のリンク自体ではなく GitHub Pages の公開設定が未完了の状態です。  
-Pages を有効化した後、反映まで数分かかる場合があります。
 
 ### 操作方法
 
@@ -122,7 +119,7 @@ It is designed to work well as a GitHub portfolio piece for frontend job hunting
 Live URL:
 
 ```text
-https://noki8188.github.io/game/
+https://noki8188.github.io/snake-portfolio/
 ```
 
 ### Why I built this
@@ -176,11 +173,8 @@ In GitHub, open `Settings` -> `Pages` and use:
 The expected public URL is:
 
 ```text
-https://noki8188.github.io/game/
+https://noki8188.github.io/snake-portfolio/
 ```
-
-As of 2026-03-19, that URL was still returning a 404 GitHub Pages screen, which means the repository has not finished Pages setup yet.  
-After enabling Pages, it may take a few minutes for the site to become available.
 
 ### Manual verification checklist
 
