@@ -1,6 +1,8 @@
 # Classic Snake
 
-[Play online on GitHub Pages](https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME/)
+[Play online on GitHub Pages](https://noki8188.github.io/game/)
+
+Repository: [https://github.com/noki8188/game](https://github.com/noki8188/game)
 
 ## 日本語
 
@@ -8,6 +10,12 @@
 
 クラシックな Snake を、依存関係なしの静的フロントエンド作品として実装したミニプロジェクトです。  
 日本でのフロントエンド就職活動を意識し、機能を絞りつつ、コードの読みやすさ・ロジック分離・テスト・GitHub Pages での公開しやすさを重視しました。
+
+公開 URL:
+
+```text
+https://noki8188.github.io/game/
+```
 
 ### このプロジェクトを作った理由
 
@@ -62,6 +70,23 @@ Node.js が入っていれば、テストは以下で実行できます。
 node --test
 ```
 
+### GitHub Pages で公開する方法
+
+GitHub の `Settings` -> `Pages` で以下を設定します。
+
+- Source: `Deploy from a branch`
+- Branch: `main`
+- Folder: `/ (root)`
+
+公開後の URL は以下です。
+
+```text
+https://noki8188.github.io/game/
+```
+
+2026-03-19 時点ではこの URL は 404 を返していたため、README のリンク自体ではなく GitHub Pages の公開設定が未完了の状態です。  
+Pages を有効化した後、反映まで数分かかる場合があります。
+
 ### 操作方法
 
 - `Arrow Keys` または `WASD`: 移動
@@ -79,7 +104,7 @@ node --test
 
 ### スクリーンショット
 
-スクリーンショットは公開前に `docs/screenshot.png` などとして追加してください。
+公開前にゲーム画面のスクリーンショットを追加すると、ポートフォリオとして見やすくなります。
 
 ### 今後の改善案
 
@@ -93,6 +118,12 @@ node --test
 
 This is a small classic Snake project built as a dependency-free static frontend app.  
 It is designed to work well as a GitHub portfolio piece for frontend job hunting in Japan: compact scope, clean code, separated game logic, basic tests, and easy GitHub Pages deployment.
+
+Live URL:
+
+```text
+https://noki8188.github.io/game/
+```
 
 ### Why I built this
 
@@ -133,6 +164,23 @@ If Node.js is installed, run tests with:
 ```bash
 node --test
 ```
+
+### How to publish on GitHub Pages
+
+In GitHub, open `Settings` -> `Pages` and use:
+
+- Source: `Deploy from a branch`
+- Branch: `main`
+- Folder: `/ (root)`
+
+The expected public URL is:
+
+```text
+https://noki8188.github.io/game/
+```
+
+As of 2026-03-19, that URL was still returning a 404 GitHub Pages screen, which means the repository has not finished Pages setup yet.  
+After enabling Pages, it may take a few minutes for the site to become available.
 
 ### Manual verification checklist
 
